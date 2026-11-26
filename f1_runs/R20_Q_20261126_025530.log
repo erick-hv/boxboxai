@@ -1,0 +1,495 @@
+# F1 Auto Runner — R20 / Q
+# Started : 2026-11-26T02:55:30.932581+00:00
+############################################################
+
+>>> f1_2026_predictor.py
+
+core           INFO 	Loading data for Las Vegas Grand Prix - Race [v3.9.2]
+req            INFO 	No cached data found for session_info. Loading data...
+_api           INFO 	Fetching session info data...
+tokens         INFO 	Signing in to Formula 1 account...
+transport    WARNING 	Failed to authenticate with Formula 1 account, continuing without authentication: No F1 account credentials available. Set the environment variables F1_USERNAME and F1_PASSWORD.
+logger      WARNING 	Failed to load session info data!
+req            INFO 	No cached data found for driver_info. Loading data...
+_api           INFO 	Fetching driver list...
+tokens         INFO 	Signing in to Formula 1 account...
+transport    WARNING 	Failed to authenticate with Formula 1 account, continuing without authentication: No F1 account credentials available. Set the environment variables F1_USERNAME and F1_PASSWORD.
+core        WARNING 	Failed to load extended driver information!
+req            INFO 	No cached data found for session_status_data. Loading data...
+_api           INFO 	Fetching session status data...
+tokens         INFO 	Signing in to Formula 1 account...
+transport    WARNING 	Failed to authenticate with Formula 1 account, continuing without authentication: No F1 account credentials available. Set the environment variables F1_USERNAME and F1_PASSWORD.
+logger      WARNING 	Failed to load session status data!
+req            INFO 	No cached data found for lap_count. Loading data...
+_api           INFO 	Fetching lap count data...
+tokens         INFO 	Signing in to Formula 1 account...
+transport    WARNING 	Failed to authenticate with Formula 1 account, continuing without authentication: No F1 account credentials available. Set the environment variables F1_USERNAME and F1_PASSWORD.
+logger      WARNING 	Failed to load total lap count!
+req            INFO 	No cached data found for track_status_data. Loading data...
+_api           INFO 	Fetching track status data...
+tokens         INFO 	Signing in to Formula 1 account...
+transport    WARNING 	Failed to authenticate with Formula 1 account, continuing without authentication: No F1 account credentials available. Set the environment variables F1_USERNAME and F1_PASSWORD.
+logger      WARNING 	Failed to load track status data!
+req            INFO 	No cached data found for _extended_timing_data. Loading data...
+_api           INFO 	Fetching timing data...
+tokens         INFO 	Signing in to Formula 1 account...
+transport    WARNING 	Failed to authenticate with Formula 1 account, continuing without authentication: No F1 account credentials available. Set the environment variables F1_USERNAME and F1_PASSWORD.
+logger      WARNING 	Failed to load timing data!
+core        WARNING 	Failed to add first lap time from Ergast for drivers: ['3', '63', '6', '1', '41', '43', '10', '12', '44', '16', '55', '81', '27', '5', '11', '87', '14', '51', '18', '77', '30']
+core           INFO 	Finished loading data for 22 drivers: ['3', '1', '81', '12', '10', '43', '44', '55', '63', '16', '27', '5', '87', '30', '6', '51', '18', '77', '14', '41', '11', '23']
+core           INFO 	Loading data for Chinese Grand Prix - Sprint Qualifying [v3.9.2]
+req            INFO 	No cached data found for session_info. Loading data...
+_api           INFO 	Fetching session info data...
+tokens         INFO 	Signing in to Formula 1 account...
+transport    WARNING 	Failed to authenticate with Formula 1 account, continuing without authentication: No F1 account credentials available. Set the environment variables F1_USERNAME and F1_PASSWORD.
+logger      WARNING 	Failed to load session info data!
+req            INFO 	No cached data found for driver_info. Loading data...
+_api           INFO 	Fetching driver list...
+tokens         INFO 	Signing in to Formula 1 account...
+transport    WARNING 	Failed to authenticate with Formula 1 account, continuing without authentication: No F1 account credentials available. Set the environment variables F1_USERNAME and F1_PASSWORD.
+core        WARNING 	Failed to load extended driver information!
+core        WARNING 	Sprint Qualifying is not supported by Ergast! Limited results are calculated from timing data.
+core        WARNING 	Failed to load driver list and session results!
+core           INFO 	Finished loading data for 0 drivers: []
+core           INFO 	Loading data for Miami Grand Prix - Sprint Qualifying [v3.9.2]
+req            INFO 	No cached data found for session_info. Loading data...
+_api           INFO 	Fetching session info data...
+tokens         INFO 	Signing in to Formula 1 account...
+transport    WARNING 	Failed to authenticate with Formula 1 account, continuing without authentication: No F1 account credentials available. Set the environment variables F1_USERNAME and F1_PASSWORD.
+logger      WARNING 	Failed to load session info data!
+req            INFO 	No cached data found for driver_info. Loading data...
+_api           INFO 	Fetching driver list...
+tokens         INFO 	Signing in to Formula 1 account...
+transport    WARNING 	Failed to authenticate with Formula 1 account, continuing without authentication: No F1 account credentials available. Set the environment variables F1_USERNAME and F1_PASSWORD.
+core        WARNING 	Failed to load extended driver information!
+core        WARNING 	Sprint Qualifying is not supported by Ergast! Limited results are calculated from timing data.
+core        WARNING 	Failed to load driver list and session results!
+core           INFO 	Finished loading data for 0 drivers: []
+core           INFO 	Loading data for Canadian Grand Prix - Sprint Qualifying [v3.9.2]
+req            INFO 	No cached data found for session_info. Loading data...
+_api           INFO 	Fetching session info data...
+tokens         INFO 	Signing in to Formula 1 account...
+transport    WARNING 	Failed to authenticate with Formula 1 account, continuing without authentication: No F1 account credentials available. Set the environment variables F1_USERNAME and F1_PASSWORD.
+logger      WARNING 	Failed to load session info data!
+req            INFO 	No cached data found for driver_info. Loading data...
+_api           INFO 	Fetching driver list...
+tokens         INFO 	Signing in to Formula 1 account...
+transport    WARNING 	Failed to authenticate with Formula 1 account, continuing without authentication: No F1 account credentials available. Set the environment variables F1_USERNAME and F1_PASSWORD.
+core        WARNING 	Failed to load extended driver information!
+core        WARNING 	Sprint Qualifying is not supported by Ergast! Limited results are calculated from timing data.
+core        WARNING 	Failed to load driver list and session results!
+core           INFO 	Finished loading data for 0 drivers: []
+core           INFO 	Loading data for British Grand Prix - Sprint Qualifying [v3.9.2]
+req            INFO 	No cached data found for session_info. Loading data...
+_api           INFO 	Fetching session info data...
+tokens         INFO 	Signing in to Formula 1 account...
+transport    WARNING 	Failed to authenticate with Formula 1 account, continuing without authentication: No F1 account credentials available. Set the environment variables F1_USERNAME and F1_PASSWORD.
+logger      WARNING 	Failed to load session info data!
+req            INFO 	No cached data found for driver_info. Loading data...
+_api           INFO 	Fetching driver list...
+tokens         INFO 	Signing in to Formula 1 account...
+transport    WARNING 	Failed to authenticate with Formula 1 account, continuing without authentication: No F1 account credentials available. Set the environment variables F1_USERNAME and F1_PASSWORD.
+core        WARNING 	Failed to load extended driver information!
+core        WARNING 	Sprint Qualifying is not supported by Ergast! Limited results are calculated from timing data.
+core        WARNING 	Failed to load driver list and session results!
+core           INFO 	Finished loading data for 0 drivers: []
+core           INFO 	Loading data for Dutch Grand Prix - Sprint Qualifying [v3.9.2]
+req            INFO 	No cached data found for session_info. Loading data...
+_api           INFO 	Fetching session info data...
+tokens         INFO 	Signing in to Formula 1 account...
+transport    WARNING 	Failed to authenticate with Formula 1 account, continuing without authentication: No F1 account credentials available. Set the environment variables F1_USERNAME and F1_PASSWORD.
+logger      WARNING 	Failed to load session info data!
+req            INFO 	No cached data found for driver_info. Loading data...
+_api           INFO 	Fetching driver list...
+tokens         INFO 	Signing in to Formula 1 account...
+transport    WARNING 	Failed to authenticate with Formula 1 account, continuing without authentication: No F1 account credentials available. Set the environment variables F1_USERNAME and F1_PASSWORD.
+core        WARNING 	Failed to load extended driver information!
+core        WARNING 	Sprint Qualifying is not supported by Ergast! Limited results are calculated from timing data.
+core        WARNING 	Failed to load driver list and session results!
+core           INFO 	Finished loading data for 0 drivers: []
+📅  Descargando calendario 2026...
+   ✅  23 carreras encontradas en el calendario.
+
+📅  Calendario 2026: 23 carreras
+🔍  Verificando rondas completadas...
+   ✅  Ronda 1: Australian Grand Prix — completa
+   ✅  Ronda 2: Chinese Grand Prix — completa
+   ✅  Ronda 3: Japanese Grand Prix — completa
+   ✅  Ronda 4: Miami Grand Prix — completa
+   ✅  Ronda 5: Canadian Grand Prix — completa
+   ✅  Ronda 6: Monaco Grand Prix — completa
+   ✅  Ronda 7: Barcelona Grand Prix — completa
+   ✅  Ronda 8: Austrian Grand Prix — completa
+   ✅  Ronda 9: British Grand Prix — completa
+   ✅  Ronda 10: Belgian Grand Prix — completa
+   ✅  Ronda 11: Hungarian Grand Prix — completa
+   ✅  Ronda 12: Dutch Grand Prix — completa
+   ✅  Ronda 13: Italian Grand Prix — completa
+   ✅  Ronda 14: Spanish Grand Prix — completa
+   ✅  Ronda 15: Azerbaijan Grand Prix — completa
+   ✅  Ronda 16: Bahrain Grand Prix in Malaysia — completa
+   ✅  Ronda 17: Singapore Grand Prix — completa
+   ⏳  Rate limit — esperando 1s...
+   ⏳  Rate limit — esperando 2s...
+   ⏳  Rate limit — esperando 4s...
+   ⏳  Ronda 18 — aún no disputada
+   ⏳  Rate limit — esperando 1s...
+   ⏳  Rate limit — esperando 2s...
+   ⏳  Rate limit — esperando 4s...
+   ⏳  Ronda 19 — aún no disputada
+   ✅  Ronda 20: Brazilian Grand Prix — completa
+   ✅  Ronda 21: Las Vegas Grand Prix — completa
+   ⏳  Rate limit — esperando 1s...
+   ⏳  Rate limit — esperando 2s...
+   ⏳  Rate limit — esperando 4s...
+   ⏳  Ronda 22 — aún no disputada
+   ⏳  Rate limit — esperando 1s...
+   ⏳  Rate limit — esperando 2s...
+   ⏳  Rate limit — esperando 4s...
+   ⏳  Ronda 23 — aún no disputada
+   Completadas : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 20, 21]
+   Próxima     : Ronda 18
+🏆  Descargando standings de pilotos...
+🏗   Descargando standings de constructores...
+   ⏳  Rate limit — esperando 1s...
+🏁  Descargando resultados de 19 carrera(s)...
+⏱   Descargando resultados de clasificación...
+   ⏳  Rate limit — esperando 1s...
+   ⏳  Rate limit — esperando 2s...
+🏃  Descargando resultados de sprint...
+   ⏳  Rate limit — esperando 1s...
+   ⏳  Rate limit — esperando 2s...
+   ⏳  Rate limit — esperando 4s...
+   ⏳  Rate limit — esperando 1s...
+   ⏳  Rate limit — esperando 2s...
+   ⏳  Rate limit — esperando 4s...
+   ⏳  Rate limit — esperando 1s...
+   ⏳  Rate limit — esperando 2s...
+   ⏳  Rate limit — esperando 4s...
+   ⏳  Rate limit — esperando 1s...
+   ⏳  Rate limit — esperando 2s...
+   ⏳  Rate limit — esperando 4s...
+
+🔍  Descargando session keys de OpenF1...
+   ✅  131 sesiones encontradas en OpenF1
+🔍  Verificando disponibilidad de datos de telemetría...
+   ⚠  OpenF1 sin datos de vuelta todavía, verificando FastF1...
+   ⚠  Ni OpenF1 ni FastF1 tienen datos de vuelta todavía
+      El modelo usará solo datos API (resultados, qualy, standings)
+🔧  Descargando datos de pit stops...
+   ⏳  Rate limit — esperando 1s...
+   ⏳  Rate limit — esperando 2s...
+   ⏳  Rate limit — esperando 4s...
+📋  Calculando penalizaciones acumuladas...
+   ⏳  Rate limit — esperando 1s...
+   ⏳  Rate limit — esperando 2s...
+   ⏳  Rate limit — esperando 4s...
+   ⏳  Rate limit — esperando 1s...
+   ⏳  Rate limit — esperando 2s...
+⚡  Descargando sprint qualifying (FastF1)...
+   ⚠  FastF1 [SQ R16]: Session type 'SQ' does not exist for this event
+📍  Descargando historial de Circuit of the Americas (americas) — últimos 3 años...
+   ⏳  Rate limit — esperando 1s...
+   ⏳  Rate limit — esperando 1s...
+   ⏳  Rate limit — esperando 2s...
+   ✅  60 resultados en 3 temporadas — 20 pilotos con ≥2 visitas
+🗂   Calculando perfil por tipo de circuito...
+   📊  Fuente de datos de vuelta: Solo API
+   🏁  Circuito: Circuit of the Americas
+   🗂   Tipo: mixed  |  Dificultad adelantar: 0.45
+   ⚖   Peso qualifying dinámico: 29.2%
+
+🎯  Descargando datos pre-carrera del próximo GP (Ronda 18)...
+
+🏎️  Corner telemetry analysis (FastF1)...
+   ℹ️  Corner telemetry: 'Circuit of the Americas' not in CIRCUIT_CORNERS — neutral
+🌤   Consultando datos de clima (Open-Meteo)...
+   ⚠  Hora de carrera fuera del rango del pronóstico — usando ventana 72h
+   📊  Pronóstico horario (nowcast omitido: carrera en -751h > 6h)
+   ✅  Clima obtenido para Circuit of the Americas (Austin, USA)
+🚦  Buscando penalizaciones de parrilla...
+   ⏳  Rate limit — esperando 1s...
+   ⏳  Rate limit — esperando 2s...
+   ⏳  Rate limit — esperando 4s...
+
+🧬  Cargando perfiles comportamentales...
+   📂  Perfiles cargados desde caché (0.0d antigüedad, 29 pilotos)
+
+   📊  TOP 5 POR MÉTRICA COMPORTAMENTAL 2023-2025:
+   Adelantadores netos desde P6-P15:
+     1. VER    +5.111
+     2. PER    +4.579
+     3. HAM    +2.621
+     4. RUS    +1.833
+     5. LEC    +1.824
+   Consistencia en clasificación (σ vs compañero):
+     1. SAR    +2.716
+     2. BOT    +3.475
+     3. ZHO    +3.475
+     4. DEV    +3.606
+     5. HAD    +3.991
+   Especialistas en lluvia (neg = mejor en mojado):
+     1. SAR    -5.513
+     2. ALB    -5.174
+     3. BOT    -4.919
+     4. OCO    -4.498
+     5. ZHO    -4.182
+   Fiabilidad histórica 2023-2025 (menor DNF%):
+     1. VER    +0.033
+     2. NOR    +0.100
+     3. HAM    +0.117
+     4. RUS    +0.133
+     5. PIA    +0.150
+   Gestión de neumáticos (ganancia últimas 20% vueltas):
+     1. COL    +0.375
+     2. DEV    +0.222
+     3. PER    +0.154
+     4. STR    +0.143
+     5. VER    +0.140
+
+
+🎙️  Analizando sentimiento de rueda de prensa...
+   ℹ️   Sin transcripción para R18 — sentimiento neutral
+
+🔨  Construyendo matriz de features...
+   🔥  Rachas de podio activas:
+      VER    7 carreras top-3 consecutivas (score=1.00)
+      NOR    2 carreras top-3 consecutivas (score=0.30)
+      PIA    1 carreras top-3 consecutivas (score=0.15)
+   💥  Post-DNF bounce (última carrera): ALB, ALO, LIN, PER
+   🏎  Affinity top 5 (menor pos. media = más afinidad al circuito):
+      VER    1.67
+      NOR    2.67
+      PER    5.50
+      RUS    5.67
+      LEC    7.33
+   ⚠  Sin datos de sector del próximo GP — sector_balance neutral
+   🧬  Perfiles comportamentales: 22/25 pilotos con datos 2023-2025
+   🔍  IsolationForest: sin datos suficientes (0/4 features) — neutral
+      GAS    +0.996  ███████████████████
+      OCO    +0.987  ███████████████████
+      HUL    +0.986  ███████████████████
+      LIN    +0.984  ███████████████████
+      CAM    +0.984  ███████████████████
+
+🔴  Inventario de neumáticos (sesiones de práctica completadas):
+   ⏳  Sin datos de práctica completada — inventario neutral (0.0)
+
+🧠  Cargando priors bayesianos...
+   📂  Primera ejecución — sin priors previos
+
+💾  Modo modelo: full retrain (guardado R-1 → actual R21)
+
+🤖  Activando XGBoost + LightGBM + GP — Quali+Race (19 carreras ≥ 6)...
+   🏎  XGB quali model → pole predicted: ANT (P3.4)
+   ✅  XGBoost Race MAE (LOO): 3.68 posiciones
+   ✅  XGBoost: entrenamiento completo (418 muestras)
+   📊  Top features XGBoost (race model):
+      momentum_pos           0.335  █████████████████████████████████
+      avg_finish             0.161  ████████████████
+      avg_grid               0.125  ████████████
+      champ_pts              0.093  █████████
+      recent_form            0.079  ███████
+   ⚠  lightgbm no instalado — omitiendo LGBM
+   🌊  GP top-5 predicciones (σ = incertidumbre por datos escasos):
+      ANT   P 3.7  σ=4.76  ▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪
+      HAM   P 6.1  σ=4.71  ▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪
+      VER   P 6.4  σ=4.75  ▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪
+      RUS   P 6.5  σ=4.72  ▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪
+      LEC   P 6.8  σ=4.71  ▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪
+   🔧  Kernel optimizado: RBF(length_scale=10) + WhiteKernel(noise_level=0.539)
+   ✅  GP: 418 muestras, 21 features
+   🔄  Aplicando feedback XGBoost a pesos manuales...
+
+   📊  Importancias blend (XGB+LGBM):
+      momentum_pos               0.335  
+      avg_finish                 0.161  
+      avg_grid                   0.125  
+      champ_pts                  0.093  
+      recent_form                0.079  
+      dnf_rate                   0.026  
+      predicted_quali_pos        0.022  
+      teammate_delta             0.021  
+      tyre_management_index      0.021  
+      constructor_pts            0.020  
+   🏆  Top feature esta carrera: momentum_pos (0.335)
+   ⚠  No se pudieron guardar priors: Object of type float32 is not JSON serializable
+
+🧠  LSTM momentum model...
+   ⚠  torch not installed — LSTM skipped  (pip install torch)
+
+🕸️  GNN overtaking model...
+   ⚠  torch not installed — GNN skipped  (pip install torch)
+
+🔩  Calculando fiabilidad y riesgo por componente...
+
+🏎️  Pirelli compound selection...
+   🏎️  Compounds (cached): C3/C4/C5 → softness 1.00  [confirmed ✓]
+🎲  Corriendo 10,000 simulaciones Monte Carlo...
+   🚦  SC/VSC prob: 50%  (λ=0.69, ~0.7 SC esperados por carrera)
+   🔁  Undercut prob: 50%  (ventana óptima laps 18–22, compound scale ×1.10)
+   🥊  Head-to-head: 0/300 pares lopsided (>95% / <5%)
+   ✅  Simulaciones completadas.
+💾  Head-to-head matrix guardada en: f1_runs/R18_H2H_MATRIX.csv
+
+🧠  Actualizando priors bayesianos con carrera 21...
+   ⚠  No se pudieron guardar priors: Object of type float32 is not JSON serializable
+   💾  Priors guardados en: ./f1_2026_bayesian_priors.json
+   📊  Mayores ajustes acumulados:
+      SAI: ×1.054 (⬆ subestimado)
+      HAD: ×0.958 (⬇ sobreestimado)
+      LIN: ×0.958 (⬇ sobreestimado)
+   ⚠  No se pudieron guardar priors: Object of type float32 is not JSON serializable
+
+📐  Brier Score R8 (Austrian Grand Prix) [bootstrapped]: 0.0277  (predicho: RUS  |  ganador real: RUS)
+
+🔄  Corriendo validación LOO (19 carreras)...
+
+📐  VALIDACIÓN LOO — Historial de temporada (Leave-One-Race-Out)
+  Rd   Carrera                            Brier    Pred   Real   Roll-3
+  ────────────────────────────────────────────────────────────────────
+  R1   Australian Grand Prix              0.0387  ANT    RUS     [0.0387]
+  R2   Chinese Grand Prix                 0.0364  ANT    ANT   ✓ [0.0376]
+  R3   Japanese Grand Prix                0.0366  ANT    ANT   ✓ [0.0372]
+  R4   Miami Grand Prix                   0.0364  ANT    ANT   ✓ [0.0365]
+  R5   Canadian Grand Prix                0.0366  ANT    ANT   ✓ [0.0365]
+  R6   Monaco Grand Prix                  0.0362  ANT    ANT   ✓ [0.0364]
+  R7   Barcelona Grand Prix               0.0384  ANT    HAM     [0.0371]
+  R8   Austrian Grand Prix                0.0386  VER    RUS     [0.0377]
+  R9   British Grand Prix                 0.0384  VER    LEC     [0.0385]
+  R10  Belgian Grand Prix                 0.0360  ANT    ANT   ✓ [0.0377]
+  R11  Hungarian Grand Prix               0.0374  ANT    NOR     [0.0373]
+  R12  Dutch Grand Prix                   0.0371  VER    NOR     [0.0368]
+  R13  Italian Grand Prix                 0.0366  ANT    ANT   ✓ [0.0370]
+  R14  Spanish Grand Prix                 0.0363  ANT    ANT   ✓ [0.0367]
+  R15  Azerbaijan Grand Prix              0.0387  ANT    RUS     [0.0372]
+  R16  Bahrain Grand Prix in Malaysia     0.0373  ANT    VER     [0.0374]
+  R17  Singapore Grand Prix               0.0355  VER    VER   ✓ [0.0372]
+  R20  Brazilian Grand Prix               0.0375  ANT    NOR     [0.0368]
+  R21  Las Vegas Grand Prix               0.0371  ANT    VER     [0.0367]
+  ────────────────────────────────────────────────────────────────────
+  Media LOO                               0.0371   (9/19 ganadores correctos)
+  Tendencia (ú3 vs p3): 0.0372 → 0.0367  [→ estable]
+
+📏  CALIBRACIÓN DEL MODELO (19 carreras LOO)
+  Bucket    Predicciones  Ganadas  Tasa real  Estado
+  ────────────────────────────────────────────────────────────
+  0-5%               412        5       1.2%  ✓ calibrado
+  5-10%               63       14      22.2%  ~ subestimado
+  10-15%               —        —          —  —
+  15-20%               —        —          —  —
+  20%+                 —        —          —  —
+  ────────────────────────────────────────────────────────────
+  Calibration score (MAE): 8.00pp  [mejorable]  (0 = perfecto, <5pp = bueno)
+
+   🔬  Stacking meta-modelo — pesos aprendidos por tipo de circuito:
+      high_speed  : XGB 0.50  LGBM 0.50  (6 rondas)
+      street      : XGB 0.50  LGBM 0.50  (4 rondas)
+      technical   : XGB 0.50  LGBM 0.50  (3 rondas)
+      mixed       : XGB 0.50  LGBM 0.50  (6 rondas)
+   💾  Meta-modelo guardado (19 rondas, R21)
+   ⚠  No se pudieron guardar priors: Object of type float32 is not JSON serializable
+
+══════════════════════════════════════════════════════════════════════
+  🏎   F1 2026  ·  PREDICCIÓN DE CARRERA
+══════════════════════════════════════════════════════════════════════
+  Carrera         : United States Grand Prix
+  Circuito        : Circuit of the Americas  —  USA
+  Fecha           : 2026-10-25
+  Carreras usadas : 19
+  Modelo          : XGBoost Quali+Race + Feedback Loop
+  Clima           : ☀  Seco esperado  |  Pista ~18°C  |  Humedad 57%  [horario]
+══════════════════════════════════════════════════════════════════════
+
+  📊  TABLA 1 — PREDICCIÓN DE VICTORIA
+
+╭─────┬───────────────────────┬──────────────┬───────┬─────────────────────────────┬──────────────┬────────────┬─────────────╮
+│     │ Piloto                │ Equipo       │   Pts │ 🎲 Ganar MC                  │ 🏆 Podio MC   │   Pos Esp. │ Intervalo   │
+├─────┼───────────────────────┼──────────────┼───────┼─────────────────────────────┼──────────────┼────────────┼─────────────┤
+│  🥇  │ Lando Norris          │ McLaren      │   264 │ 19.6%  █████████░░░░░░░░░░░ │ 39.6%        │        5   │ P1 – P11    │
+│  🥈  │ Max Verstappen        │ Red Bull     │   304 │ 9.6%  ████░░░░░░░░░░░░░░░░  │ 26.4%        │        6.8 │ P1 – P14    │
+│  🥉  │ Andrea Kimi Antonelli │ Mercedes     │   402 │ 9.6%  ████░░░░░░░░░░░░░░░░  │ 26.2%        │        7.2 │ P1 – P14    │
+│ 4.  │ Charles Leclerc       │ Ferrari      │   250 │ 6.9%  ███░░░░░░░░░░░░░░░░░  │ 20.3%        │        7.8 │ P2 – P15    │
+│ 5.  │ George Russell        │ Mercedes     │   264 │ 6.2%  ███░░░░░░░░░░░░░░░░░  │ 19.4%        │        8   │ P2 – P15    │
+│ 6.  │ Lewis Hamilton        │ Ferrari      │   267 │ 5.5%  ██░░░░░░░░░░░░░░░░░░  │ 17.3%        │        8.5 │ P2 – P15    │
+│ 7.  │ Oscar Piastri         │ McLaren      │   167 │ 5.5%  ██░░░░░░░░░░░░░░░░░░  │ 17.4%        │        8   │ P2 – P15    │
+│ 8.  │ Isack Hadjar          │ Red Bull     │   122 │ 3.5%  █░░░░░░░░░░░░░░░░░░░  │ 12.8%        │        9.1 │ P2 – P15    │
+│ 9.  │ Liam Lawson           │ Racing Bulls │    89 │ 4.4%  ██░░░░░░░░░░░░░░░░░░  │ 13.7%        │        8.5 │ P2 – P15    │
+│ 10. │ Pierre Gasly          │ Alpine       │    52 │ 2.7%  █░░░░░░░░░░░░░░░░░░░  │ 9.3%         │        8.8 │ P2 – P15    │
+│ 11. │ Nico Hülkenberg       │ Audi         │    14 │ 2.9%  █░░░░░░░░░░░░░░░░░░░  │ 9.2%         │        9   │ P2 – P16    │
+│ 12. │ Franco Colapinto      │ Alpine       │    35 │ 2.9%  █░░░░░░░░░░░░░░░░░░░  │ 9.1%         │        9.1 │ P2 – P16    │
+│ 13. │ Arvid Lindblad        │ Racing Bulls │    38 │ 2.0%  ░░░░░░░░░░░░░░░░░░░░  │ 7.6%         │        9.3 │ P3 – P16    │
+│ 14. │ Oliver Bearman        │ Haas         │    23 │ 2.0%  █░░░░░░░░░░░░░░░░░░░  │ 7.2%         │        9.4 │ P3 – P16    │
+│ 15. │ Yuki Tsunoda          │ Racing Bulls │     1 │ 2.8%  █░░░░░░░░░░░░░░░░░░░  │ 9.8%         │        9.5 │ P3 – P16    │
+│ 16. │ Gabriel Bortoleto     │ Audi         │    14 │ 2.0%  ░░░░░░░░░░░░░░░░░░░░  │ 7.0%         │        9.7 │ P3 – P16    │
+│ 17. │ Carlos Sainz          │ Williams     │    11 │ 1.4%  ░░░░░░░░░░░░░░░░░░░░  │ 6.0%         │        9.8 │ P3 – P16    │
+│ 18. │ Esteban Ocon          │ Haas         │     7 │ 1.7%  ░░░░░░░░░░░░░░░░░░░░  │ 6.3%         │        9.8 │ P3 – P16    │
+│ 19. │ Rafael Camara         │ Haas         │     0 │ 2.7%  █░░░░░░░░░░░░░░░░░░░  │ 9.5%         │        9.7 │ P3 – P16    │
+│ 20. │ Fernando Alonso       │ Aston Martin │     7 │ 0.7%  ░░░░░░░░░░░░░░░░░░░░  │ 3.0%         │       10.8 │ P4 – P17    │
+│ 21. │ Sergio Pérez          │ Cadillac     │     0 │ 0.9%  ░░░░░░░░░░░░░░░░░░░░  │ 4.8%         │       10.1 │ P3 – P16    │
+│ 22. │ Alexander Albon       │ Williams     │     5 │ 0.9%  ░░░░░░░░░░░░░░░░░░░░  │ 3.8%         │       10.4 │ P4 – P17    │
+│ 23. │ Ryo Hirakawa          │ Haas         │     1 │ 2.3%  █░░░░░░░░░░░░░░░░░░░  │ 9.0%         │       10.2 │ P3 – P16    │
+│ 24. │ Lance Stroll          │ Aston Martin │     0 │ 0.6%  ░░░░░░░░░░░░░░░░░░░░  │ 2.4%         │       11.2 │ P4 – P17    │
+│ 25. │ Valtteri Bottas       │ Cadillac     │     0 │ 0.7%  ░░░░░░░░░░░░░░░░░░░░  │ 3.0%         │       10.5 │ P4 – P17    │
+╰─────┴───────────────────────┴──────────────┴───────┴─────────────────────────────┴──────────────┴────────────┴─────────────╯
+
+  📈  PROBABILIDADES — Ganar & Podio  (todos los pilotos)
+
+    NOR     19.6% win  (P10: 14.0% — P90: 26.0%)  │   39.6% podio
+    VER      9.6% win  (P10: 6.0% — P90: 14.0%)  │   26.4% podio
+    ANT      9.6% win  (P10: 6.0% — P90: 13.1%)  │   26.2% podio
+    LEC      6.9% win  (P10: 4.0% — P90: 10.1%)  │   20.3% podio
+    RUS      6.2% win  (P10: 3.0% — P90: 9.0%)  │   19.4% podio
+    HAM      5.5% win  (P10: 3.0% — P90: 9.0%)  │   17.3% podio
+    PIA      5.5% win  (P10: 3.0% — P90: 9.0%)  │   17.4% podio
+    HAD      3.5% win  (P10: 1.0% — P90: 6.0%)  │   12.8% podio
+    LAW      4.4% win  (P10: 2.0% — P90: 7.0%)  │   13.7% podio
+    GAS      2.7% win  │    9.3% podio
+    HUL      2.9% win  │    9.2% podio
+    COL      2.9% win  │    9.1% podio
+    LIN      2.0% win  │    7.6% podio
+    BEA      2.0% win  │    7.2% podio
+    TSU      2.8% win  │    9.8% podio
+    BOR      2.0% win  │    7.0% podio
+    SAI      1.4% win  │    6.0% podio
+    OCO      1.7% win  │    6.3% podio
+    CAM      2.7% win  │    9.5% podio
+    ALO      0.7% win  │    3.0% podio
+    PER      0.9% win  │    4.8% podio
+    ALB      0.9% win  │    3.8% podio
+    HIR      2.3% win  │    9.0% podio
+    STR      0.6% win  │    2.4% podio
+    BOT      0.7% win  │    3.0% podio
+
+  🔮  Predicción más incierta       : STR (epistémica: 0.00, aleatoria: 3.2)
+
+
+  🔬  TABLA 2 — DETALLE TÉCNICO  (Top 10)
+
+╭─────┬───────────────────────┬──────────────┬────────────┬────────────┬────────────┬─────────┬─────────────┬────────────┬───────────────╮
+│     │ Piloto                │ Qualy Next   │ FP Next%   │   Fin Prom │   Forma(3) │ Fiab%   │ DNFs/Carr   │   Deg Neum │   Δ Compañero │
+├─────┼───────────────────────┼──────────────┼────────────┼────────────┼────────────┼─────────┼─────────────┼────────────┼───────────────┤
+│  🥇  │ Lando Norris          │ P22          │ +0.00%     │        3.6 │         18 │ 82.2%   │ 4/19        │          0 │          1.21 │
+│  🥈  │ Max Verstappen        │ P22          │ +0.00%     │        1.7 │         23 │ 82.2%   │ 4/19        │          0 │          2.31 │
+│  🥉  │ Andrea Kimi Antonelli │ P22          │ +0.00%     │        3.7 │         12 │ 93.3%   │ 1/19        │          0 │          3.21 │
+│ 4.  │ Charles Leclerc       │ P22          │ +0.00%     │        6.9 │          5 │ 85.9%   │ 3/19        │          0 │         -1.26 │
+│ 5.  │ George Russell        │ P22          │ +0.00%     │        7.1 │          5 │ 85.9%   │ 3/19        │          0 │         -3.21 │
+│ 6.  │ Lewis Hamilton        │ P22          │ +0.00%     │        6.9 │          6 │ 89.6%   │ 2/19        │          0 │          1.26 │
+│ 7.  │ Oscar Piastri         │ P22          │ +0.00%     │        5.5 │         12 │ 82.2%   │ 4/19        │          0 │         -1.21 │
+│ 8.  │ Isack Hadjar          │ P22          │ +0.00%     │        8.6 │          5 │ 80.0%   │ 4/16        │          0 │         -2.31 │
+│ 9.  │ Liam Lawson           │ P22          │ +0.00%     │        9.9 │          3 │ 74.8%   │ 6/19        │          0 │          2    │
+│ 10. │ Pierre Gasly          │ P22          │ +0.00%     │        9.7 │          5 │ 56.3%   │ 11/19       │          0 │          1.11 │
+╰─────┴───────────────────────┴──────────────┴────────────┴────────────┴────────────┴─────────┴─────────────┴────────────┴───────────────╯
+
+  ──────────────────────────────────────────────────────────────────────
+  ✅  PROBABLE GANADOR  :  Lando Norris  (McLaren)
+  🎲  Monte Carlo       :  19.6% ganar  |  39.6% podio  |  82.5% terminar
+  📊  Posición esperada :  5.0  (intervalo P10=1 – P90=11)
+──────────────────────────────────────────────────────────────────────
+  ⚠   Modelo estadístico + 10,000 simulaciones Monte Carlo.
+      Estrategia, clima y mecánica pueden cambiar cualquier predicción.
+
+💾  Resultados guardados en: f1_2026_predicciones.csv
+
+
+[exit 0]

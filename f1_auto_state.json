@@ -197,22 +197,32 @@
     "log": "skipped"
   },
   "R20_R": {
-    "first_seen": "2026-11-11T02:04:37.487129+00:00"
+    "first_seen": "2026-11-11T02:04:37.487129+00:00",
+    "triggered_at": "2026-11-26T03:01:09.943719+00:00",
+    "log": "/home/runner/work/boxboxai/boxboxai/f1_runs/R20_R_20261126_025849.log"
   },
   "R21_pre_race": {
     "triggered_at": "2026-11-22T04:57:15.734000+00:00",
     "log": "skipped"
   },
   "R20_FP1": {
-    "first_seen": "2026-11-25T09:13:05.468570+00:00"
+    "first_seen": "2026-11-25T09:13:05.468570+00:00",
+    "triggered_at": "2026-11-26T02:33:22.649955+00:00",
+    "log": "/home/runner/work/boxboxai/boxboxai/f1_runs/R20_FP1_20261126_022200.log"
   },
   "R20_FP2": {
-    "first_seen": "2026-11-25T09:13:05.985589+00:00"
+    "first_seen": "2026-11-25T09:13:05.985589+00:00",
+    "triggered_at": "2026-11-26T02:44:19.123287+00:00",
+    "log": "/home/runner/work/boxboxai/boxboxai/f1_runs/R20_FP2_20261126_023323.log"
   },
   "R20_FP3": {
-    "first_seen": "2026-11-25T09:13:06.535709+00:00"
+    "first_seen": "2026-11-25T09:13:06.535709+00:00",
+    "triggered_at": "2026-11-26T02:55:30.399905+00:00",
+    "log": "/home/runner/work/boxboxai/boxboxai/f1_runs/R20_FP3_20261126_024419.log"
   },
   "R20_Q": {
-    "first_seen": "2026-11-25T09:13:07.024522+00:00"
+    "first_seen": "2026-11-25T09:13:07.024522+00:00",
+    "triggered_at": "2026-11-26T02:58:49.144116+00:00",
+    "log": "/home/runner/work/boxboxai/boxboxai/f1_runs/R20_Q_20261126_025530.log"
   }
 }
