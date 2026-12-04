@@ -1,0 +1,46 @@
+# F1 Auto Runner — R21 / FP3
+# Started : 2026-12-04T01:48:28.264880+00:00
+############################################################
+
+>>> f1_2026_predictor.py
+
+📅  Descargando calendario 2026...
+   ✅  23 carreras encontradas en el calendario.
+
+📅  Calendario 2026: 23 carreras
+🔍  Verificando rondas completadas...
+   ✅  Ronda 1: Australian Grand Prix — completa
+   ✅  Ronda 2: Chinese Grand Prix — completa
+   ✅  Ronda 3: Japanese Grand Prix — completa
+   ✅  Ronda 4: Miami Grand Prix — completa
+   ✅  Ronda 5: Canadian Grand Prix — completa
+   ✅  Ronda 6: Monaco Grand Prix — completa
+   ✅  Ronda 7: Barcelona Grand Prix — completa
+   ✅  Ronda 8: Austrian Grand Prix — completa
+   ✅  Ronda 9: British Grand Prix — completa
+   ✅  Ronda 10: Belgian Grand Prix — completa
+   ✅  Ronda 11: Hungarian Grand Prix — completa
+   ✅  Ronda 12: Dutch Grand Prix — completa
+   ✅  Ronda 13: Italian Grand Prix — completa
+   ✅  Ronda 14: Spanish Grand Prix — completa
+   ✅  Ronda 15: Azerbaijan Grand Prix — completa
+   ✅  Ronda 16: Bahrain Grand Prix in Malaysia — completa
+   ✅  Ronda 17: Singapore Grand Prix — completa
+   ✅  Ronda 18: United States Grand Prix — completa
+   ✅  Ronda 19: Mexico City Grand Prix — completa
+   ✅  Ronda 20: Brazilian Grand Prix — completa
+   ✅  Ronda 21: Las Vegas Grand Prix — completa
+   ✅  Ronda 22: Qatar Grand Prix — completa
+   ⏳  Ronda 23 — aún no disputada
+   Completadas : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+   Próxima     : Ronda 23
+🏆  Descargando standings de pilotos...
+   ⏳  Rate limit — esperando 1s...
+   ⏳  Rate limit — esperando 2s...
+   ⏳  Rate limit — esperando 4s...
+🏗   Descargando standings de constructores...
+   ⏳  Rate limit — esperando 1s...
+   ⏳  Rate limit — esperando 2s...
+❌  No se pudieron obtener los standings.
+
+[exit 1]

@@ -226,15 +226,26 @@
     "log": "/home/runner/work/boxboxai/boxboxai/f1_runs/R20_Q_20261126_025530.log"
   },
   "R21_FP1": {
-    "first_seen": "2026-11-29T01:11:51.284659+00:00"
+    "first_seen": "2026-11-29T01:11:51.284659+00:00",
+    "triggered_at": "2026-12-04T01:44:26.911182+00:00",
+    "log": "/home/runner/work/boxboxai/boxboxai/f1_runs/R21_FP1_20261204_014418.log"
   },
   "R21_FP2": {
-    "first_seen": "2026-11-29T01:11:52.048203+00:00"
+    "first_seen": "2026-11-29T01:11:52.048203+00:00",
+    "triggered_at": "2026-12-04T01:48:27.528071+00:00",
+    "log": "/home/runner/work/boxboxai/boxboxai/f1_runs/R21_FP2_20261204_014427.log"
   },
   "R21_FP3": {
-    "first_seen": "2026-11-29T01:11:52.828254+00:00"
+    "first_seen": "2026-11-29T01:11:52.828254+00:00",
+    "triggered_at": "2026-12-04T01:48:49.253424+00:00",
+    "log": "/home/runner/work/boxboxai/boxboxai/f1_runs/R21_FP3_20261204_014828.log"
   },
   "R21_Q": {
-    "first_seen": "2026-11-29T01:11:53.533156+00:00"
+    "first_seen": "2026-11-29T01:11:53.533156+00:00",
+    "triggered_at": "2026-12-04T01:51:15.076643+00:00",
+    "log": "/home/runner/work/boxboxai/boxboxai/f1_runs/R21_Q_20261204_014849.log"
+  },
+  "R21_R": {
+    "first_seen": "2026-12-04T01:51:15.519798+00:00"
   }
 }

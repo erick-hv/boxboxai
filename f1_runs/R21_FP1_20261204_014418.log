@@ -1,0 +1,13 @@
+# F1 Auto Runner — R21 / FP1
+# Started : 2026-12-04T01:44:18.248076+00:00
+############################################################
+
+>>> f1_2026_predictor.py
+
+📅  Descargando calendario 2026...
+   ⏳  Rate limit — esperando 1s...
+   ⏳  Rate limit — esperando 2s...
+   ⏳  Rate limit — esperando 4s...
+❌  No se pudo descargar el calendario. Verifica tu conexión.
+
+[exit 1]

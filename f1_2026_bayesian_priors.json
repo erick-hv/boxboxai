@@ -1,10 +1,10 @@
 {
   "_model_meta": {
-    "last_trained_round": 21,
+    "last_trained_round": 22,
     "mode": "full retrain"
   },
   "feature_importance_history": [
     {
-      "round": 21,
+      "round": 22,
       "importances": {
-        "momentum_pos": 
+        "avg_finish": 
